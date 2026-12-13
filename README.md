@@ -49,7 +49,7 @@ Modele pobierają się z Hugging Face przy pierwszym uruchomieniu (kilka GB).
 
 ## 💾 Wersja dla Windows (bez instalowania Pythona)
 
-1. Pobierz `FileSearcher-windows-x64.zip` z [najnowszego wydania](https://github.com/c-airr/FileSearcher/releases/latest) i rozpakuj w dowolnym miejscu (potrzeba ok. 10 GB wolnego miejsca na biblioteki i modele).
+1. Pobierz `FileSearcher-windows-x64.zip` z [najnowszego wydania](https://github.com/realairr/FileSearcher/releases/latest) i rozpakuj w dowolnym miejscu (potrzeba ok. 10 GB wolnego miejsca na biblioteki i modele).
 2. Uruchom `FileSearcher.exe`. Przy pierwszym starcie program:
    - wykrywa kartę graficzną i instaluje pasującego PyTorcha (ok. 3 GB, jednorazowo),
    - pyta o folder ze zdjęciami i zapisuje go w `config.json`,
